@@ -21,6 +21,10 @@ Reaching your website is the same for PHPstorm
 
 ### Adding a new site for local development
 
+Begin by cloning the repository that contains the repository you're working with. We'll be working with the [SLAC Features](https://github.com/SLAC-OCIO/slac-features.git) codebase
+
+Cloning to the `/var/sites/` directory is recommended.
+
 Included in the Grail package is a script, named *virtualhost.sh* it is located in your bin directory `/Users/yourusername/bin`
 
 Open a terminal (Command + Space, type 'terminal' hit enter)
