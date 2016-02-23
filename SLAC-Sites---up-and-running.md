@@ -27,7 +27,9 @@ Begin by cloning the repository that contains the repository you're working with
 
 Cloning to the `/var/sites/` directory is recommended.
 
-I'm going to create a site named 'slac-ext' So, the command to clone slac-ext would be: `git clone https://github.com/SLAC-OCIO/slac-features.git /var/sites/slac-ext`
+I'm going to create a site named 'slac-ext' So, the command to clone slac-ext would be: 
+
+`$ git clone https://github.com/SLAC-OCIO/slac-features.git /var/sites/slac-ext`
 
 **Webserver Configuration**
 
@@ -41,7 +43,7 @@ You'll enter the path to the script and give it parameters.
 
 For example, were I to setup my local machine to load a site called 'slac-ext', in the terminal I would enter:
 
-`~/bin/virtualhost.sh slac-ext`
+`$ ~/bin/virtualhost.sh slac-ext`
 
 You will receive output that resembles the following:
 
@@ -82,7 +84,7 @@ Icon?                      slac-features.settings.php slac-gtw.settings.php     
 
 We'll use slac-features.settings.php. You'll copy this file to your website.
 
-`cp /usr/local/grail/roles/slac.grail-slac-sites-build/files/slac-features.settings.php /var/sites/slac-ext/sites/default/settings.php`
+`$ cp /usr/local/grail/roles/slac.grail-slac-sites-build/files/slac-features.settings.php /var/sites/slac-ext/sites/default/settings.php`
 
 **Site Initialization**
 
