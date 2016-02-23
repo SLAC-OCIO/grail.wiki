@@ -32,3 +32,19 @@ For example, were I to setup my local machine to load a site called 'slac-ext', 
 `~/bin/virtualhost.sh slac-ext`
 
 ```
+Enter your password to continue...
+Password:
+Create http://slac-ext:80/? [Y/n]: y
+Creating a virtualhost for slac-ext...
++ Adding slac-ext to /etc/hosts... done
++ Looking in /var/sites for an existing document root to use...
+  searching to a maximum directory depth of 2. This could take some time...
+  - Use /var/sites/slac-ext as the virtualhost folder? [Y/n] /var/sites/slac-ext
+  + Creating folder /var/sites/slac-ext... done
++ Creating 'index.html'... done
++ Creating virtualhost file... done
++ Flushing cache... done
++ Restarting Apache... done
+
+http://slac-ext:80/ is set up and ready for use.
+```
