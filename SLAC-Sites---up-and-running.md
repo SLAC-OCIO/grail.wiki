@@ -31,6 +31,8 @@ For example, were I to setup my local machine to load a site called 'slac-ext', 
 
 `~/bin/virtualhost.sh slac-ext`
 
+You will receive output that resembles the following:
+
 ```
 Enter your password to continue...
 Password:
