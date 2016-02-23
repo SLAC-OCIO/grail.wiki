@@ -50,3 +50,4 @@ Creating a virtualhost for slac-ext...
 
 http://slac-ext:80/ is set up and ready for use.
 ```
+
